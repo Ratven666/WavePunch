@@ -15,6 +15,7 @@ wind = Wind(latitude=latitude, longitude=longitude)
 wind.load_from_directory("data/wind/lat_44.6706_lon_37.8022")
 df = wind.whether_data
 
+df.to_csv("all_wind_data.csv")
 print(tabulate(df.head(), headers="keys", tablefmt="psql"))
 
 print(df.info())
