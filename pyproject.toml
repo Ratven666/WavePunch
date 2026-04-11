@@ -5,11 +5,15 @@ description = ""
 authors = [
     {name = "MikhailVystrchil",email = "Ratven@yandex.ru"}
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.12,<4.0"
 dependencies = [
     "geopandas (>=1.1.3,<2.0.0)",
     "matplotlib (>=3.10.8,<4.0.0)",
-    "tabulate (>=0.10.0,<0.11.0)"
+    "tabulate (>=0.10.0,<0.11.0)",
+    "requests (>=2.33.1,<3.0.0)",
+    "loguru (>=0.7.3,<0.8.0)",
+    "plotly (>=6.7.0,<7.0.0)",
+    "pyarrow (>=23.0.1,<24.0.0)"
 ]
 
 
