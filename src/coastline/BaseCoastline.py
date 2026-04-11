@@ -4,7 +4,6 @@ from abc import ABC, abstractmethod
 from typing import Iterator, Optional, Any
 
 import geopandas as gpd
-import matplotlib.pyplot as plt
 from shapely import Point
 
 from src.coastline.plotters.MatplotlibCoastlinePlotter import MatplotlibCoastlinePlotter

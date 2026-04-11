@@ -1,6 +1,5 @@
 from typing import Optional
 
-from matplotlib import pyplot as plt
 from shapely import Point
 
 from src.coastline.BaseCoastline import BaseCoastline
@@ -52,7 +51,6 @@ class LandMaskedCoastline(BaseCoastline):
 
     def plot(self, plotter=MatplotlibLandMaskedTracePlotter(), **kwargs):
         return plotter.plot(self, **kwargs)
-
 
     def __repr__(self) -> str:
         return (
